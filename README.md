@@ -219,6 +219,3 @@ At higher scale, I would split the checker into a dedicated worker (second ECS s
 | POST   | `/urls`         | Register a URL (`{"url": "https://..."}`)   |
 | DELETE | `/urls/{id}`    | Stop monitoring a URL                        |
 
-## AI Collaboration
-
-See [AI_LOG.md](./AI_LOG.md) for details on how AI tools were used to build this project.
